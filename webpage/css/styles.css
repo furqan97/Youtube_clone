@@ -1,0 +1,108 @@
+body{
+  background:#f9f9f9;
+  padding-top:65px;
+}
+
+/* NAV SEARCH */
+.search-box input{
+  width:350px;
+  padding:6px;
+  border:1px solid #ccc;
+  border-radius:20px 0 0 20px;
+}
+.search-box button{
+  border:1px solid #ccc;
+  padding:6px 14px;
+  border-radius:0 20px 20px 0;
+  background:#f8f8f8;
+}
+
+/* SIDEBAR */
+.sidebar{
+  background:white;
+  height:100vh;
+  padding-top:15px;
+}
+.sidebar p{
+  padding:10px;
+  cursor:pointer;
+}
+.sidebar p:hover{
+  background:#eee;
+  border-radius:6px;
+}
+
+.content{
+  padding:15px;
+}
+
+.chips span{
+  background:#eee;
+  padding:6px 14px;
+  border-radius:20px;
+  margin-right:6px;
+  cursor:pointer;
+}
+.chips .active{
+  background:black;
+  color:white;
+}
+
+.video-card{
+  background:white;
+  padding:10px;
+  border-radius:10px;
+  transition:0.3s;
+}
+.video-card img{
+  width:100%;
+  border-radius:10px;
+}
+.video-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 6px 15px rgba(0,0,0,0.15);
+}
+
+
+.shorts{
+  display:flex;
+  gap:15px;
+  overflow-x:auto;
+}
+.short-card{
+  width:200px;
+  transition:0.3s;
+}
+.short-card img{
+  width:100%;
+  border-radius:12px;
+}
+.short-card:hover{
+  transform:scale(1.05);
+}
+/* DESKTOP SIDEBAR */
+.sidebar{
+  position:fixed;
+  top:65px;
+  left:0;
+  width:220px;
+  height:100%;
+  background:white;
+  padding:10px;
+}
+
+.content{
+  margin-left:220px;
+  padding:80px 20px 20px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .sidebar{
+    display:none;
+  }
+  .content{
+    margin-left:0;
+    padding-top:80px;
+  }
+}
